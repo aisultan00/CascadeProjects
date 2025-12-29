@@ -1,0 +1,19 @@
+
+> server@1.0.0 start
+> node server.js
+
+Server is running on port 5000
+✓ MongoDB Connected: ac-fd9njig-shard-00-01.23fjpes.mongodb.net
+Token verification error: TokenExpiredError: jwt expired
+    at /home/aisultan/CascadeProjects/windsurf-project/server/node_modules/jsonwebtoken/verify.js:190:21
+    at getSecret (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/jsonwebtoken/verify.js:97:14)
+    at module.exports [as verify] (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/jsonwebtoken/verify.js:101:10)
+    at exports.protect (/home/aisultan/CascadeProjects/windsurf-project/server/middlewares/auth.middleware.js:24:27)
+    at Layer.handle [as handle_request] (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/layer.js:95:5)
+    at /home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/index.js:284:15
+    at param (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/index.js:365:14) {
+  expiredAt: 2025-11-27T13:21:34.000Z
+}

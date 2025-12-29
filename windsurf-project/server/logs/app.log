@@ -1,0 +1,277 @@
+[2025-11-27T10:27:38.503Z] [ERROR] Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "User"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/users/undefined/enrolled-courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692827997d39a7e2810a2c43",
+  "stack": "CastError: Cast to ObjectId failed for value \"undefined\" (type string) at path \"_id\" for model \"User\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getEnrolledCourses (/home/aisultan/CascadeProjects/windsurf-project/server/services/users.service.js:49:16)"
+}
+[2025-11-27T10:27:38.510Z] [ERROR] Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "User"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/users/undefined/enrolled-courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692827997d39a7e2810a2c43",
+  "stack": "CastError: Cast to ObjectId failed for value \"undefined\" (type string) at path \"_id\" for model \"User\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getEnrolledCourses (/home/aisultan/CascadeProjects/windsurf-project/server/services/users.service.js:49:16)"
+}
+[2025-11-27T10:27:59.710Z] [ERROR] Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "User"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/users/undefined/enrolled-courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692827997d39a7e2810a2c43",
+  "stack": "CastError: Cast to ObjectId failed for value \"undefined\" (type string) at path \"_id\" for model \"User\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getEnrolledCourses (/home/aisultan/CascadeProjects/windsurf-project/server/services/users.service.js:49:16)"
+}
+[2025-11-27T10:27:59.715Z] [ERROR] Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "User"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/users/undefined/enrolled-courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692827997d39a7e2810a2c43",
+  "stack": "CastError: Cast to ObjectId failed for value \"undefined\" (type string) at path \"_id\" for model \"User\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getEnrolledCourses (/home/aisultan/CascadeProjects/windsurf-project/server/services/users.service.js:49:16)"
+}
+[2025-11-27T10:28:08.563Z] [ERROR] Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "User"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/users/undefined/enrolled-courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692827997d39a7e2810a2c43",
+  "stack": "CastError: Cast to ObjectId failed for value \"undefined\" (type string) at path \"_id\" for model \"User\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getEnrolledCourses (/home/aisultan/CascadeProjects/windsurf-project/server/services/users.service.js:49:16)"
+}
+[2025-11-27T10:28:08.571Z] [ERROR] Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "User"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/users/undefined/enrolled-courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692827997d39a7e2810a2c43",
+  "stack": "CastError: Cast to ObjectId failed for value \"undefined\" (type string) at path \"_id\" for model \"User\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getEnrolledCourses (/home/aisultan/CascadeProjects/windsurf-project/server/services/users.service.js:49:16)"
+}
+[2025-11-27T10:35:45.728Z] [ERROR] Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/1",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:45.736Z] [ERROR] Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/1",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:48.500Z] [ERROR] Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/1",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:48.507Z] [ERROR] Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/1",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:49.460Z] [ERROR] Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/1",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:49.466Z] [ERROR] Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/1",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"1\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:53.430Z] [ERROR] Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/2",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"2\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T10:35:53.435Z] [ERROR] Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/2",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"2\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T12:31:39.455Z] [ERROR] Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/2",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"2\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T12:31:39.471Z] [ERROR] Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/2",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"2\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T12:31:42.194Z] [ERROR] Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/2",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"2\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-11-27T12:31:42.208Z] [ERROR] Cast to ObjectId failed for value "2" (type string) at path "_id" for model "Course"
+{
+  "statusCode": 500,
+  "method": "GET",
+  "path": "/api/courses/2",
+  "ip": "::ffff:127.0.0.1",
+  "stack": "CastError: Cast to ObjectId failed for value \"2\" (type string) at path \"_id\" for model \"Course\"\n    at SchemaObjectId.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schema/objectId.js:253:11)\n    at SchemaType.applySetters (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1288:12)\n    at SchemaType.castForQuery (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/schemaType.js:1724:17)\n    at cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/cast.js:390:32)\n    at Query.cast (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:5060:12)\n    at Query._castConditions (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2374:10)\n    at model.Query._findOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:2697:8)\n    at model.Query.exec (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/query.js:4627:80)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async exports.getCourseById (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:45:18)"
+}
+[2025-12-01T13:49:09.595Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:49:11.700Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:49:12.620Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:49:24.096Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:49:29.950Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:49:33.378Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:50:49.856Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d8fb289b65fce7cd6578a",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d8fb989b65fce7cd657cf') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:52:06.342Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d9d4a58dea8b9b6036de3",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:55:51.054Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d9d4a58dea8b9b6036de3",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:56:14.233Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d9d4a58dea8b9b6036de3",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-01T13:56:21.908Z] [ERROR] E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/tests",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "692d9d4a58dea8b9b6036de3",
+  "stack": "MongoServerError: E11000 duplicate key error collection: test.tests index: lesson_1 dup key: { lesson: ObjectId('692d9d5158dea8b9b6036e29') }\n    at InsertOneOperation.handleOk (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at tryOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:214:34)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async executeOperation (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/operations/execute_operation.js:78:16)\n    at async Collection.insertOne (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongodb/lib/collection.js:154:16)"
+}
+[2025-12-11T16:29:01.627Z] [ERROR] Course validation failed: modules.0: Cast to [ObjectId] failed for value "[\n' +
+  '  {\n' +
+  "    title: 'фвыыфвыфвф',\n" +
+  '    lessons: [ [Object], [Object], [Object], [Object] ]\n' +
+  '  },\n' +
+  "  { title: 'ыфвфывфы', lessons: [ [Object], [Object] ] }\n" +
+  ']" (type string) at path "modules.0" because of "CastError"
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "693409d95e2c3f112e5c7d0d",
+  "stack": "ValidationError: Course validation failed: modules.0: Cast to [ObjectId] failed for value \"[\\n' +\n  '  {\\n' +\n  \"    title: 'фвыыфвыфвф',\\n\" +\n  '    lessons: [ [Object], [Object], [Object], [Object] ]\\n' +\n  '  },\\n' +\n  \"  { title: 'ыфвфывфы', lessons: [ [Object], [Object] ] }\\n\" +\n  ']\" (type string) at path \"modules.0\" because of \"CastError\"\n    at Document.invalidate (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:3362:32)\n    at model.$set (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:1484:12)\n    at model.$set (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:1136:16)\n    at model.Document (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:178:12)\n    at model.Model (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/model.js:127:12)\n    at new model (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/model.js:4861:15)\n    at exports.createCourse (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:15:18)\n    at exports.createCourse (/home/aisultan/CascadeProjects/windsurf-project/server/controllers/courses.controller.js:21:40)\n    at Layer.handle [as handle_request] (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/layer.js:95:5)\n    at next (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/route.js:149:13)"
+}
+[2025-12-13T11:53:55.262Z] [ERROR] Course validation failed: modules.0: Cast to [ObjectId] failed for value "[\n' +
+  "  { title: 'dsadas', lessons: [ [Object], [Object], [Object] ] },\n" +
+  "  { title: 'sadasdas', lessons: [ [Object] ] },\n" +
+  "  { title: 'sadasd', lessons: [ [Object] ] }\n" +
+  ']" (type string) at path "modules.0" because of "CastError"
+{
+  "statusCode": 500,
+  "method": "POST",
+  "path": "/api/courses",
+  "ip": "::ffff:127.0.0.1",
+  "userId": "693409d95e2c3f112e5c7d0d",
+  "stack": "ValidationError: Course validation failed: modules.0: Cast to [ObjectId] failed for value \"[\\n' +\n  \"  { title: 'dsadas', lessons: [ [Object], [Object], [Object] ] },\\n\" +\n  \"  { title: 'sadasdas', lessons: [ [Object] ] },\\n\" +\n  \"  { title: 'sadasd', lessons: [ [Object] ] }\\n\" +\n  ']\" (type string) at path \"modules.0\" because of \"CastError\"\n    at Document.invalidate (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:3362:32)\n    at model.$set (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:1484:12)\n    at model.$set (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:1136:16)\n    at model.Document (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/document.js:178:12)\n    at model.Model (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/model.js:127:12)\n    at new model (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/mongoose/lib/model.js:4861:15)\n    at exports.createCourse (/home/aisultan/CascadeProjects/windsurf-project/server/services/courses.service.js:15:18)\n    at exports.createCourse (/home/aisultan/CascadeProjects/windsurf-project/server/controllers/courses.controller.js:21:40)\n    at Layer.handle [as handle_request] (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/layer.js:95:5)\n    at next (/home/aisultan/CascadeProjects/windsurf-project/server/node_modules/express/lib/router/route.js:149:13)"
+}
